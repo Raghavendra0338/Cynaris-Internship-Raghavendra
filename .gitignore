@@ -1,1 +1,24 @@
+
+# Virtual environments
 .venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Testing and formatting cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Log files
+*.log
